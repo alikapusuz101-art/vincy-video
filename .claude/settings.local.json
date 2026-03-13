@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx --yes vite build)",
+      "Bash(mdfind \"kMDItemFSName == ''node'' && kMDItemContentType == ''public.unix-executable''\")"
+    ]
+  }
+}
